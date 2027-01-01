@@ -1,7 +1,53 @@
 {
-  "version": 1,
-  "updated": "2027/1/1",
-  "cards": [],
+  "version": 2,
+  "updated": "2027/1/1 第 2 版",
+  "cards": [
+    {
+      "id": "cathay-am-basic",
+      "until": "2027-12-31",
+      "url": "https://www.cathaybk.com.tw/cathaybk/personal/credit-card/cards/intro/asia-miles/"
+    },
+    {
+      "id": "cathay-am-platinum",
+      "until": "2027-12-31",
+      "url": "https://www.cathaybk.com.tw/cathaybk/personal/credit-card/cards/intro/asia-miles/"
+    },
+    {
+      "id": "cathay-am-titanium",
+      "until": "2027-12-31",
+      "url": "https://www.cathaybk.com.tw/cathaybk/personal/credit-card/cards/intro/asia-miles/"
+    },
+    {
+      "id": "cathay-am-world",
+      "until": "2027-12-31",
+      "url": "https://www.cathaybk.com.tw/cathaybk/personal/credit-card/cards/intro/asia-miles/"
+    },
+    {
+      "id": "ctbc-ci-prestige",
+      "until": "2027-08-31",
+      "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/CTBCCI/index.html"
+    },
+    {
+      "id": "ctbc-ci-infinite",
+      "until": "2027-08-31",
+      "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/CTBCCI/index.html"
+    },
+    {
+      "id": "ctbc-ci-signature",
+      "until": "2027-08-31",
+      "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/CTBCCI/index.html"
+    },
+    {
+      "id": "fubon-insurance",
+      "until": "2027-12-31",
+      "url": "https://www.fubon.com/banking/personal/credit_card/all_card/insurance/insurance.htm"
+    },
+    {
+      "id": "sunny-visa",
+      "until": "2027-12-31",
+      "url": "https://www.sunnybank.com.tw/net/Page/Smenu/125"
+    }
+  ],
   "removed": [],
   "programs": []
 }
